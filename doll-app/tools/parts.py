@@ -15,7 +15,7 @@ EARS = "sherpa-onnx-kws-zipformer-zh-en-3M-2025-12-20"; VOICE = "kitten-nano-en-
 FILES = {
     "library": (BASE + "v2.0.4/sherpa-onnx-static-link-onnxruntime-2.0.4.aar", "0a8a733aeec4da28f0a22375606ee1c7d8b9c7125babd707a9a0d4e3a3975087"),
     "ears": (BASE + f"kws-models/{EARS}.tar.bz2", "68447f4fbc67e70eee3a93961f36e81e98f47aef73ce7e7ca00885c6cd3616a6"),
-    "scribe": (BASE + f"asr-models/{SCRIBE}.tar.bz2", "12efdfe1c6523a2665f05b2852dcbe34d2b79ae50a6dbfed8196aa2cf20a6705"),
+    "scribe": (BASE + f"asr-models/{SCRIBE}.tar.bz2", "23be7debbb52e8b0268e70ef92574c29544ac51d7438dea977d16b4ce446bf6b"),
     "vad": (BASE + "asr-models/silero_vad.onnx", "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6"),
     "voice": (BASE + f"tts-models/{VOICE}.tar.bz2", "6fa5be852612ce761094ba74ee6123b4fc4acfefa79bf64dc63acae4a83af2fd"),
     "words": (BASE + "tts-models/lexicon-en-us.txt", "8b67ae549a465eee78f92ecb74644ad90c3c58ce65f19c68baf85878a10ef73a"),
@@ -29,7 +29,7 @@ INSIDE = {
         f"{EARS}/tokens.txt": ("ears/tokens.txt", "2d3f32311f9b692b964da3c90e830258d3e78e013cb0c992dbfb15cd5a1a71b0"),
     },
     "scribe": {
-        f"{SCRIBE}/encoder-epoch-30-avg-1.int8.onnx": ("scribe/encoder.onnx", "62be226a7b28a38e82cc522184ee01c46751df06bdd070dc9e1572a836ebbe78"),
+        f"{SCRIBE}/encoder-epoch-30-avg-1.int8.onnx": ("scribe/encoder.onnx", "d3eff4b1bd747bd781a47966795988539227d05638524b0313f26d3a166962d7"),
         f"{SCRIBE}/decoder-epoch-30-avg-1.int8.onnx": ("scribe/decoder.onnx", "2b0580feb757696fa929922670b7126aaee609630349a1809fd5a2aee926d56e"),
         f"{SCRIBE}/joiner-epoch-30-avg-1.int8.onnx": ("scribe/joiner.onnx", "80160e45cca71dd52f6b0a6d3d12be18126f5308b2d4ba03f001300fea377c64"),
         f"{SCRIBE}/tokens.txt": ("scribe/tokens.txt", "0ef7d736bf4de3ef947292e4b119ef13f6808cd5f3aec225a843a7135ac1c2ce"),
