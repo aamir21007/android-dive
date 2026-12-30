@@ -1,4 +1,6 @@
-# Dolls
+# How Androidive works
+
+This is the workshop. The dolls themselves are introduced [on the front page](../README.md).
 
 An Android app with eleven little pixel dolls that live on the phone's screen. They wander, climb, nap, chat in
 mumbles, answer to their names, and carry out what you say or type. Everything is set up on the phone itself: no
@@ -143,6 +145,9 @@ Android only installs an update over the old app if both are signed with the sam
 `tools/key2.enc`, encrypted; the owner of the app has the passphrase. `tools/sign.py` signs a build with it. Version 1.0
 was signed with `tools/key.enc` and has to be uninstalled before a newer one goes on.
 Raise `versionCode` in `app/build.gradle.kts` for every release.
+
+A version of your own needs a key of its own (`tools/sign.py new my.enc`) and another `applicationId` in
+`app/build.gradle.kts`, so that both can live on the same phone.
 
 A commit message with `[release]` in it prints both editions into the build log, without the big parts for ears and voice.
 `tools/pack.py whole` puts those back in, from the same files that `tools/parts.py` fetched, and leaves out processors

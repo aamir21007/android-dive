@@ -1,0 +1,10 @@
+name: Something else
+description: A crash, a glitch, an idea, or a question
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What's on your mind?", description: "For a crash or a glitch: what you did just before, and a screenshot if you have one." }
+    validations: { required: true }
+  - type: input
+    id: phone
+    attributes: { label: "Phone, Android version, app version", description: "Only if it's about something that goes wrong." }

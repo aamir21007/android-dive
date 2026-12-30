@@ -1,0 +1,18 @@
+name: A doll got it wrong
+description: It misheard, misunderstood, or did something else entirely
+body:
+  - type: input
+    id: said
+    attributes: { label: "What did you say?", description: "Word for word if you can. Please leave out real names and phone numbers.", placeholder: "Hey Pom, play some music and turn the volume down" }
+    validations: { required: true }
+  - type: input
+    id: cloud
+    attributes: { label: "What appeared in the thought cloud?", description: "That's what the doll heard. If it is right, the ears are fine and the brain needs help." }
+  - type: textarea
+    id: did
+    attributes: { label: "What did the doll do, and what should it have done?" }
+    validations: { required: true }
+  - type: input
+    id: phone
+    attributes: { label: "Phone, Android version, app version", placeholder: "Pixel 7, Android 15, Androidive 3.2" }
+    validations: { required: true }
